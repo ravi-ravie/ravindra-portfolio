@@ -124,7 +124,6 @@ export default function ProjectCard({ project }) {
           }`}
         >
           {project.title}
-          <span className="text-accent">.</span>
         </h3>
 
         <p

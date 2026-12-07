@@ -63,7 +63,6 @@ export default function Navbar() {
           </span>
           <span className="font-serif text-[20px] leading-none tracking-[-0.01em] text-ink">
             {profile.name}
-            <span className="text-accent">.</span>
           </span>
         </a>
 

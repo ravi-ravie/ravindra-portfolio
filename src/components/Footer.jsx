@@ -24,7 +24,6 @@ export default function Footer() {
               className="font-serif text-[2rem] leading-none text-paper transition-colors hover:text-accent-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft"
             >
               {profile.name}
-              <span className="text-accent-soft">.</span>
             </a>
             <p className="mt-3 max-w-xs text-[12px] leading-6 text-paper/55">
               Frontend developer building clear, responsive web applications with JavaScript and

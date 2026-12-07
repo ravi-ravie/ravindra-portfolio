@@ -10,7 +10,7 @@ export default function ExperienceSection() {
       <Container>
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
           <Reveal className="lg:col-span-4">
-            <SectionHeading index="02" eyebrow="Experience" title="Where I’ve" accent="worked." />
+            <SectionHeading index="02" eyebrow="Experience" title="Where I’ve" accent="worked" />
             <p className="mt-6 max-w-xs text-[12px] leading-6 text-muted">
               One focused internship, working inside an existing product team and codebase.
             </p>

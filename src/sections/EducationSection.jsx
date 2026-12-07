@@ -9,7 +9,7 @@ export default function EducationSection() {
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
           <Reveal className="lg:col-span-4">
-            <SectionHeading index="05" eyebrow="Education" title="Academic" accent="background." />
+            <SectionHeading index="05" eyebrow="Education" title="Academic" accent="background" />
           </Reveal>
 
           <div className="lg:col-span-8">

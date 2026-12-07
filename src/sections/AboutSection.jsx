@@ -9,7 +9,7 @@ export default function AboutSection() {
       <Container>
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
           <Reveal className="lg:col-span-4">
-            <SectionHeading index="01" eyebrow="About" title="A little about" accent="me." />
+            <SectionHeading index="01" eyebrow="About" title="A little about" accent="me" />
             <p className="mt-6 max-w-xs text-[12px] leading-6 text-muted">
               A short introduction to the work I do and the things I care about.
             </p>

@@ -15,7 +15,7 @@ function MoreProjectsCard() {
         <GithubIcon size={19} />
       </span>
       <h3 className="mt-5 font-serif text-[1.8rem] leading-none text-ink">
-        More on GitHub<span className="text-accent">.</span>
+        More on GitHub
       </h3>
       <p className="mt-3 max-w-[17rem] text-[12px] leading-6 text-muted">
         Smaller experiments, works in progress and the code behind these projects.
@@ -45,7 +45,7 @@ export default function WorkSection() {
       <Container>
         <div className="flex flex-col justify-between gap-7 lg:flex-row lg:items-end">
           <Reveal>
-            <SectionHeading index="03" eyebrow="Selected work" title="Things I’ve" accent="built." />
+            <SectionHeading index="03" eyebrow="Selected work" title="Things I’ve" accent="built" />
           </Reveal>
           <Reveal delay={0.08} className="max-w-md">
             <p className="text-[13px] leading-7 text-muted">

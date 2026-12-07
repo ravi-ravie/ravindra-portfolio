@@ -61,7 +61,7 @@ export default function HeroSection() {
               {...fadeUp(0.08)}
               className="mt-7 font-serif text-[clamp(2.75rem,7.7vw,5.4rem)] leading-[0.94] tracking-[-0.03em] text-ink"
             >
-              Ravindra Singh<span className="text-accent">.</span>
+              Ravindra Singh
             </motion.h1>
 
             <motion.div {...fadeUp(0.14)} className="mt-5 flex items-center gap-3">

@@ -17,7 +17,7 @@ export default function SkillsSection() {
               index="04"
               eyebrow="Toolkit"
               title="Technologies I"
-              accent="work with."
+              accent="work with"
             />
             <p className="mt-6 max-w-xs text-[12px] leading-6 text-muted">
               A practical toolkit, grouped by how I use it. No ratings, no percentages — just
