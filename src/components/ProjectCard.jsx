@@ -36,7 +36,16 @@ function ProjectPreview({ project, featured }) {
   const showImage = project.image && !imageFailed;
 
   return (
-    <div className="overflow-hidden rounded-md border border-line-strong/60 bg-surface">
+    <a
+      href={project.liveUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      title={`Open ${project.title}`}
+      className="group/preview block overflow-hidden rounded-md border border-line-strong/60 bg-surface focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent"
+    >
+      <span className="sr-only">
+        Open {project.title} live project at {getDomain(project.liveUrl)} (opens in a new tab)
+      </span>
       <BrowserBar url={project.liveUrl} compact={!featured} />
       <div
         className={`relative overflow-hidden bg-[#efeee7] ${
@@ -63,11 +72,18 @@ function ProjectPreview({ project, featured }) {
             loading={featured ? "eager" : "lazy"}
             decoding="async"
             onError={() => setImageFailed(true)}
-            className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.015]"
+            className="absolute inset-0 h-full w-full object-cover object-left-top transition-transform duration-700 ease-out group-hover:scale-[1.015]"
           />
         ) : null}
+
+        <span
+          className="pointer-events-none absolute right-3 top-3 z-10 grid h-8 w-8 place-items-center rounded-full border border-paper/25 bg-ink/85 text-paper opacity-0 transition-opacity duration-200 group-hover/preview:opacity-100 group-focus-visible/preview:opacity-100"
+          aria-hidden="true"
+        >
+          <ArrowUpRight size={14} />
+        </span>
       </div>
-    </div>
+    </a>
   );
 }
 

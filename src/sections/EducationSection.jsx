@@ -28,7 +28,6 @@ export default function EducationSection() {
                     <p className="text-[10px] font-medium uppercase tracking-[0.16em] text-ink-soft">
                       {entry.period}
                     </p>
-                    <p className="mt-1 text-[11px] text-muted">{entry.status}</p>
                   </div>
                 </div>
               </Reveal>

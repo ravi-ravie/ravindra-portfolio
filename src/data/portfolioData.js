@@ -19,6 +19,7 @@ export const profile = {
   name: "Ravindra Singh",
   shortName: "Ravi",
   initials: "RS",
+  image: "/images/projects/myLogo.jpg",
   role: "Frontend Developer",
   eyebrow: "Frontend developer · JavaScript · React",
   heroDescription:
@@ -31,7 +32,7 @@ export const profile = {
   about: [
     "I’m Ravindra, a frontend developer interested in building useful, well-considered web applications. I work primarily with JavaScript and React, and I enjoy turning product requirements into clear, responsive interfaces.",
     "I completed a three-month frontend development internship at Medorax, where I contributed to a healthcare ERP application. Alongside that experience, I have built independent projects in personal finance, e-commerce, movie discovery and productivity.",
-    "I value practical problem-solving, readable interfaces and code that remains understandable as a project grows. I’m continuing to strengthen my React fundamentals while exploring broader application development.",
+    "I value practical problem-solving, readable interfaces and code that remains understandable as a project grows. I’m continuing to deepen my understanding of frontend architecture, improve my UI development skills and explore broader application development.",
   ],
   facts: [
     { label: "Based in", value: "Mangalore, India" },
@@ -42,9 +43,9 @@ export const profile = {
 };
 
 export const navigation = [
-  { label: "Work", href: "#work" },
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
+  { label: "Work", href: "#work" },
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];
@@ -64,6 +65,11 @@ export const socialLinks = [
     label: "Email",
     href: "mailto:rajputt.ravi01@gmail.com",
     icon: "mail",
+  },
+  {
+    label: "X (Twitter)",
+    href: "https://x.com/ravii_ravie",
+    icon: "x",
   },
 ];
 
@@ -92,6 +98,13 @@ export const contactMethods = [
     href: "https://github.com/ravi-ravie",
     icon: "github",
   },
+  {
+    label: "X (Twitter)",
+    value: "@ravii_ravie",
+    href: "https://x.com/ravii_ravie",
+    icon: "x",
+    wide: true,
+  },
 ];
 
 export const projects = [
@@ -111,8 +124,8 @@ export const projects = [
     technologies: ["React", "JavaScript", "Vite", "Tailwind CSS", "Firebase"],
     liveUrl: "https://pennydime.vercel.app/",
     sourceUrl: "https://github.com/ravi-ravie/pennydime",
-    image: "/images/projects/pennydime.webp",
-    imageAlt: "PennyDime personal finance application sign-in screen",
+    image: "/images/projects/pennydime.png",
+    imageAlt: "PennyDime personal finance dashboard",
     featured: true,
   },
   {
@@ -183,6 +196,7 @@ export const experience = [
     role: "Frontend Developer Intern",
     company: "Medorax",
     initials: "M",
+    logo: "/images/projects/medoraxLogo.jpg",
     startDate: "6 July 2026",
     endDate: "6 October 2026",
     period: "Jul 2026 — Oct 2026",
@@ -235,7 +249,6 @@ export const education = [
     institution: "Canara College",
     location: "Mangalore, India",
     period: "2024 — 2027",
-    status: "Expected completion in 2027",
   },
 ];
 

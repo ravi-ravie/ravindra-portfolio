@@ -51,8 +51,15 @@ export default function Navbar() {
           onClick={(event) => handleNavClick(event, "#top")}
           className="group flex items-center gap-3 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
         >
-          <span className="grid h-8 w-8 place-items-center rounded-full border border-line-strong bg-surface/60 font-serif text-[13px] text-ink transition-colors group-hover:border-ink/40">
-            {profile.initials}
+          <span className="h-8 w-8 shrink-0 overflow-hidden rounded-full border border-line-strong bg-surface/60 transition-colors group-hover:border-ink/40">
+            <img
+              src={profile.image}
+              alt=""
+              width="400"
+              height="400"
+              loading="eager"
+              className="h-full w-full object-cover"
+            />
           </span>
           <span className="font-serif text-[20px] leading-none tracking-[-0.01em] text-ink">
             {profile.name}

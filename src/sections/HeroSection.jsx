@@ -159,8 +159,8 @@ export default function HeroSection() {
                   </div>
                 </dl>
 
-                <div className="flex items-center justify-between gap-3 border-t border-line pt-4">
-                  {siteConfig.resumeAvailable ? (
+                {siteConfig.resumeAvailable ? (
+                  <div className="border-t border-line pt-4">
                     <a
                       href={siteConfig.resumeUrl}
                       download={siteConfig.resumeFileName}
@@ -173,13 +173,8 @@ export default function HeroSection() {
                         className="transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                       />
                     </a>
-                  ) : (
-                    <span />
-                  )}
-                  <span className="text-[10px] uppercase tracking-[0.15em] text-muted">
-                    IST · UTC+5:30
-                  </span>
-                </div>
+                  </div>
+                ) : null}
               </div>
             </div>
 

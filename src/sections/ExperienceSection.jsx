@@ -22,8 +22,21 @@ export default function ExperienceSection() {
                 <article className="overflow-hidden rounded-xl border border-line bg-surface/65">
                   <div className="flex flex-col gap-5 border-b border-line p-6 sm:flex-row sm:items-start sm:justify-between sm:p-8">
                     <div className="flex items-start gap-4">
-                      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-line-strong bg-paper font-serif text-lg text-ink">
-                        {job.initials}
+                      <span className="h-11 w-11 shrink-0 overflow-hidden rounded-lg border border-line-strong bg-paper">
+                        {job.logo ? (
+                          <img
+                            src={job.logo}
+                            alt={`${job.company} logo`}
+                            width="100"
+                            height="100"
+                            loading="lazy"
+                            className="h-full w-full object-cover"
+                          />
+                        ) : (
+                          <span className="grid h-full w-full place-items-center font-serif text-lg text-ink">
+                            {job.initials}
+                          </span>
+                        )}
                       </span>
                       <div>
                         <h3 className="text-[17px] font-medium leading-6 text-ink">{job.role}</h3>

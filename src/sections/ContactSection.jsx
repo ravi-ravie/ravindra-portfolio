@@ -58,17 +58,6 @@ export default function ContactSection() {
                   <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
                   {siteConfig.availabilityLabel}
                 </div>
-
-                <div className="mt-8 hidden border-t border-line pt-5 lg:block">
-                  <p className="text-[10px] uppercase tracking-[0.17em] text-muted">Direct</p>
-                  <a
-                    href={`mailto:${profile.email}`}
-                    className="mt-2 inline-block break-all font-serif text-lg text-ink underline decoration-line-strong underline-offset-4 transition-colors hover:text-accent"
-                  >
-                    {profile.email}
-                  </a>
-                  <p className="mt-1 text-[11px] text-muted">{profile.phone}</p>
-                </div>
               </div>
 
               <div className="p-7 sm:p-9 lg:col-span-7 lg:p-11">
@@ -83,19 +72,25 @@ export default function ContactSection() {
                         href={method.href}
                         target={isExternal ? "_blank" : undefined}
                         rel={isExternal ? "noopener noreferrer" : undefined}
-                        className="group flex min-w-0 flex-col gap-3 bg-surface p-4 transition-colors hover:bg-paper-2/60 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent"
+                        className={`group flex min-w-0 bg-surface p-4 transition-colors hover:bg-paper-2/60 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent ${
+                          method.wide
+                            ? "flex-row items-center gap-4 sm:col-span-2"
+                            : "flex-col gap-3"
+                        }`}
                       >
-                        <span className="flex items-center justify-between">
-                          <span className="grid h-8 w-8 place-items-center rounded-full border border-line-strong bg-paper/70 text-ink-soft">
+                        <span className={`flex items-center ${method.wide ? "" : "justify-between"}`}>
+                          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-line-strong bg-paper/70 text-ink-soft">
                             <Icon size={14} aria-hidden="true" />
                           </span>
-                          <ArrowUpRight
-                            size={13}
-                            aria-hidden="true"
-                            className="text-muted transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                          />
+                          {!method.wide ? (
+                            <ArrowUpRight
+                              size={13}
+                              aria-hidden="true"
+                              className="text-muted transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                            />
+                          ) : null}
                         </span>
-                        <span className="min-w-0">
+                        <span className={method.wide ? "min-w-0 flex-1" : "min-w-0"}>
                           <span className="block text-[9px] uppercase tracking-[0.17em] text-muted">
                             {method.label}
                           </span>
@@ -103,6 +98,13 @@ export default function ContactSection() {
                             {method.value}
                           </span>
                         </span>
+                        {method.wide ? (
+                          <ArrowUpRight
+                            size={13}
+                            aria-hidden="true"
+                            className="shrink-0 text-muted transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                          />
+                        ) : null}
                       </a>
                     );
                   })}

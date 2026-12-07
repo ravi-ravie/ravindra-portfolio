@@ -78,7 +78,7 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col gap-4 pt-6 text-[10px] text-paper/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {year} {profile.name}. All rights reserved.</p>
+          <p>Designed &amp; built by {profile.name} · {year}</p>
           <div className="flex items-center gap-5">
             <span className="hidden sm:inline">Built with React, Vite and Tailwind CSS</span>
             <a
