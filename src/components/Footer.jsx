@@ -51,7 +51,7 @@ export default function Footer() {
                 download={siteConfig.resumeFileName}
                 className="inline-flex w-fit items-center gap-1.5 text-[11px] text-paper/55 transition-colors hover:text-paper focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-soft"
               >
-                Résumé
+                Resume
                 <Download size={11} aria-hidden="true" />
               </a>
             ) : null}

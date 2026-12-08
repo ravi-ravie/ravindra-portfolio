@@ -98,7 +98,7 @@ export default function HeroSection() {
                   className="inline-flex items-center gap-1.5 text-ink-soft underline decoration-line-strong underline-offset-4 transition-colors hover:text-ink"
                 >
                   <Download size={13} aria-hidden="true" />
-                  Download résumé
+                  Download resume
                 </a>
               ) : null}
               <span className="hidden h-3 w-px bg-line-strong sm:block" aria-hidden="true" />
@@ -166,7 +166,7 @@ export default function HeroSection() {
                       download={siteConfig.resumeFileName}
                       className="group inline-flex items-center gap-1.5 text-[11px] font-medium text-ink transition-colors hover:text-accent"
                     >
-                      Download résumé
+                      Download resume
                       <ArrowUpRight
                         size={13}
                         aria-hidden="true"

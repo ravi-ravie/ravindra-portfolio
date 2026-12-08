@@ -139,7 +139,7 @@ export default function ContactSection() {
                         aria-hidden="true"
                         className="transition-transform duration-200 group-hover:translate-y-0.5"
                       />
-                      Download résumé
+                      Download resume
                     </a>
                   ) : null}
                 </div>

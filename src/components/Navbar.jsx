@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { Download, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Container from "./Container";
 import { getSocialIcon } from "./iconMap";
 import { scrollToSection } from "../lib/scroll";
@@ -83,16 +83,11 @@ export default function Navbar() {
           {siteConfig.resumeAvailable ? (
             <a
               href={siteConfig.resumeUrl}
-              download={siteConfig.resumeFileName}
-              className="group inline-flex min-h-10 items-center gap-2 rounded-md border border-ink bg-ink px-4 py-2 text-[11px] font-medium tracking-[0.04em] text-paper transition-colors duration-200 hover:border-ink-soft hover:bg-ink-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex min-h-10 items-center justify-center rounded-md border border-ink bg-ink px-4 py-2 text-[11px] font-medium tracking-[0.04em] text-paper transition-colors duration-200 hover:border-ink-soft hover:bg-ink-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
-              <Download
-                size={13}
-                strokeWidth={1.8}
-                aria-hidden="true"
-                className="transition-transform duration-200 group-hover:translate-y-0.5"
-              />
-              Résumé
+              Resume
             </a>
           ) : null}
         </div>
@@ -141,11 +136,11 @@ export default function Navbar() {
                 {siteConfig.resumeAvailable ? (
                   <a
                     href={siteConfig.resumeUrl}
-                    download={siteConfig.resumeFileName}
-                    className="inline-flex min-h-11 items-center gap-2 rounded-md border border-ink bg-ink px-4 py-2 text-[11px] font-medium text-paper transition-colors hover:bg-ink-soft"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 items-center justify-center rounded-md border border-ink bg-ink px-4 py-2 text-[11px] font-medium text-paper transition-colors hover:bg-ink-soft"
                   >
-                    <Download size={14} aria-hidden="true" />
-                    Download résumé
+                    Resume
                   </a>
                 ) : null}
 
